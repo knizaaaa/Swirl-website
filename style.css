@@ -1,0 +1,93 @@
+body {
+    background-color: lightpink;
+}
+.headtext {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    font-size: 2em;
+    flex-wrap: wrap;
+    font-family: DeeDee;
+}
+
+.image-container {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.image-container img {
+    width: 100%;
+    max-width: 300px; 
+    height: auto;
+    border-radius: 10px;
+}
+.arrow {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+.arrow img {
+    width: 60px;
+    height: 60px;
+
+}
+.arrow img:hover {
+    transform: scale(1.2);
+    transition: transform 0.3s ease;
+}
+#hadik {
+    margin-top: 200px;
+}
+.text {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    font-size: 1.5em;
+    flex-wrap: wrap;
+    font-family: DeeDee;
+}
+.paragraph {
+    font-family: DeeDee;
+    font-size: 1.2em;
+    text-align: center;
+    max-width: 600px;
+    margin: 20px auto;
+    color: black;
+    background-color: whitesmoke;
+    padding: 20px;
+    border-radius: 15px;
+}
+.waittheresmorethingy {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 50px;
+    font-family: DeeDee;
+}
+.thetext {
+    font-size: 1em;
+    color: black;
+}
+.arrow1 {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+.arrow1 img {
+    width: 60px;
+    height: 60px;
+
+}
+footer {
+    text-align: center;
+    font-weight: bold;
+    background-color: pink;
+    padding: 1em;
+    width: 100%;
+    padding: 2px;
+}
